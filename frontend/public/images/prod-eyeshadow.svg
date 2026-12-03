@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7F3ED"/>
+      <stop offset="100%" stop-color="#EAE2D6"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D2622"/>
+      <stop offset="100%" stop-color="#191512"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <!-- Shadow -->
+  <rect x="138" y="212" width="532" height="390" rx="14" fill="#BFB3A2" opacity="0.45"/>
+  <!-- Outer Palette -->
+  <rect x="130" y="200" width="540" height="390" rx="12" fill="url(#case)" stroke="#B89456" stroke-width="3"/>
+  <!-- 12 Eyeshadow Pans (4x3) -->
+  <g transform="translate(168,240)">
+    <rect x="0" y="0" width="102" height="92" rx="4" fill="#E8D8C8"/>
+    <rect x="120" y="0" width="102" height="92" rx="4" fill="#D4AE8E"/>
+    <rect x="240" y="0" width="102" height="92" rx="4" fill="#C48B6B"/>
+    <rect x="360" y="0" width="102" height="92" rx="4" fill="#9A533E"/>
+
+    <rect x="0" y="110" width="102" height="92" rx="4" fill="#C9A26D"/>
+    <rect x="120" y="110" width="102" height="92" rx="4" fill="#B57B5A"/>
+    <rect x="240" y="110" width="102" height="92" rx="4" fill="#8E4E3B"/>
+    <rect x="360" y="110" width="102" height="92" rx="4" fill="#5E3429"/>
+
+    <rect x="0" y="220" width="102" height="92" rx="4" fill="#DFC3A8"/>
+    <rect x="120" y="220" width="102" height="92" rx="4" fill="#B8846D"/>
+    <rect x="240" y="220" width="102" height="92" rx="4" fill="#7D493F"/>
+    <rect x="360" y="220" width="102" height="92" rx="4" fill="#3B2621"/>
+  </g>
+</svg>

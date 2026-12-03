@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6F2EB"/>
+      <stop offset="100%" stop-color="#EAE1D4"/>
+    </linearGradient>
+    <linearGradient id="strap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7B482B"/>
+      <stop offset="50%" stop-color="#9B603C"/>
+      <stop offset="100%" stop-color="#6A3C22"/>
+    </linearGradient>
+    <linearGradient id="rosegold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7C4B4"/>
+      <stop offset="50%" stop-color="#C8927B"/>
+      <stop offset="100%" stop-color="#9A6652"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="408" cy="675" rx="140" ry="18" fill="#BFB3A1" opacity="0.5"/>
+  <!-- Top & Bottom Leather Straps -->
+  <rect x="342" y="100" width="116" height="175" rx="10" fill="url(#strap)"/>
+  <rect x="342" y="525" width="116" height="150" rx="10" fill="url(#strap)"/>
+  <!-- Stitching -->
+  <line x1="354" y1="115" x2="354" y2="265" stroke="#C5936E" stroke-width="2" stroke-dasharray="6,6"/>
+  <line x1="446" y1="115" x2="446" y2="265" stroke="#C5936E" stroke-width="2" stroke-dasharray="6,6"/>
+  <line x1="354" y1="535" x2="354" y2="660" stroke="#C5936E" stroke-width="2" stroke-dasharray="6,6"/>
+  <line x1="446" y1="535" x2="446" y2="660" stroke="#C5936E" stroke-width="2" stroke-dasharray="6,6"/>
+  <!-- Watch Crown & Lugs -->
+  <rect x="540" y="384" width="22" height="32" rx="4" fill="url(#rosegold)"/>
+  <!-- Watch Case -->
+  <circle cx="400" cy="400" r="144" fill="url(#rosegold)"/>
+  <circle cx="400" cy="400" r="126" fill="#FAF6EF"/>
+  <!-- Minimalist Hour Markers -->
+  <line x1="400" y1="290" x2="400" y2="306" stroke="#9A6652" stroke-width="4"/>
+  <line x1="400" y1="494" x2="400" y2="510" stroke="#9A6652" stroke-width="4"/>
+  <line x1="290" y1="400" x2="306" y2="400" stroke="#9A6652" stroke-width="4"/>
+  <line x1="494" y1="400" x2="510" y2="400" stroke="#9A6652" stroke-width="4"/>
+  <!-- Hands -->
+  <line x1="400" y1="400" x2="400" y2="322" stroke="#1C1917" stroke-width="4" stroke-linecap="round"/>
+  <line x1="400" y1="400" x2="465" y2="425" stroke="#1C1917" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="400" cy="400" r="7" fill="#9A6652"/>
+</svg>
